@@ -1,0 +1,28 @@
+h1 {
+	text-align: center;
+	text-decoration: underline;
+	color: blue;
+}
+
+.card {
+	display: flex;
+	gap: 20px;
+	border: 2px solid blue;
+	border-radius: 30px;
+	padding: 20px 20px 20px 20px;
+	background-color: white;
+
+}
+
+Body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 20px;
+}
+
+
+
+
+
+
+
